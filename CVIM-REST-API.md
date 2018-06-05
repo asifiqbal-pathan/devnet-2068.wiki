@@ -1,1 +1,11 @@
-Welcome to the devnet-2068 wiki!
+CVIM REST API Steps 
+
+# # Exercise 1
+
+# # Exercise 2 
+
+# # Exercise 3 
+
+# # Exercise 4 
+
+
