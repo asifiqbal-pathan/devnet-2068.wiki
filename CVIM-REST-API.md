@@ -25,6 +25,34 @@ Append "v1/hwinfo" to the URL in Exercise#1 and send the GET request again.
 
 # Exercise 3 
 
+** Obtaining the Feature Mapping for the Software Release **
+
+Append  "v1/releasemapping/mandatory_features_mapping" to the URL in Exercise#1 and send the GET request again.
+
+
 # Exercise 4 
+
+** Submitting YAML file for Offline Validation **
+
+### Step1: Get the setup data yaml file from the Cisco VIM POD.
+
+Create a GET Request with the following parameters and send it. 
+
+URL:  https://10.201.241.229:8445/v1/offlinevalidation
+
+Authorization Type: Basic 
+
+Username:  admin
+
+Password: 166d4312ec940bf2204d
+
+In the body of the HTTP response you will find the setup_data content. 
+
+
+### Step2:
+
+Copy the setup data from the HTTP response and edit the json format. 
+
+
 
 
