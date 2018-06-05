@@ -55,8 +55,8 @@ Tip:   Change
                          to  
 "jsondata":  {"external_lb_vip_address": "172.29.86.9"   
 
-Remove the " before {  
-Remove backslash from the string
+Remove the " before the curly bracket at the start.
+Remove backslash from the string wherever they appear  
 
 
 ### Step3:
