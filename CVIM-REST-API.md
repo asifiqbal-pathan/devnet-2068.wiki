@@ -1,4 +1,4 @@
-CVIM REST API Steps 
+CVIM REST API Lab for Devnet-2068
 
 # Exercise 1
 
