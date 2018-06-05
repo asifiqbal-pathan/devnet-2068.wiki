@@ -32,15 +32,11 @@ Append  "v1/releasemapping/mandatory_features_mapping" to the URL in Exercise#1 
 
 ### Step1: Get the setup data yaml file from the Cisco VIM POD.
 
-Create a GET Request with the following parameters and send it. 
-
-URL:  https://10.201.241.229:8445/v1/setupdata
-
-Authorization Type: Basic 
-
-Username:  admin
-
-Password: 166d4312ec940bf2204d
+Create a GET Request with the following parameters and send it.  
+URL:  https://10.201.241.229:8445/v1/setupdata  
+Authorization Type: Basic   
+Username:  admin  
+Password: 166d4312ec940bf2204d  
 
 In the body of the HTTP response you will find the setup_data content. 
 
@@ -56,23 +52,16 @@ Copy the setup data from the HTTP response and edit the json format to look like
 
 ### Step3:
 
-Create a POST Request and send the jsondata in the body
-
-URL:  https://10.201.241.229:8445/v1/offlinevalidation
-
-Content-Type:   application/json
-
-Authorization Type: Basic 
-
-Username:  admin
-
-Password: 166d4312ec940bf2204d
-
-Body: 
-
-   {      
-          "jsondata": {.. .. ..}
-   } 
+Create a POST Request and add the jsondata in the body  
+URL:  https://10.201.241.229:8445/v1/offlinevalidation  
+Content-Type:   application/json  
+Authorization Type: Basic   
+Username:  admin  
+Password: 166d4312ec940bf2204d  
+Body:   
+   {        
+          "jsondata": {.. .. ..}  
+   }   
 
 
 
