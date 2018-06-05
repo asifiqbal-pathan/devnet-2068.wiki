@@ -51,9 +51,9 @@ Copy the setup data from the HTTP response and edit the json format to look like
 
 Tip:   Change  
 
-"jsondata": "{  \"external_lb_vip_address\": \"172.29.86.9\"  
+"jsondata": "{  \\"external_lb_vip_address\\": \\"172.29.86.9\\"  
                          to  
-"jsondata": {"external_lb_vip_address": "172.29.86.9"   
+"jsondata":  {"external_lb_vip_address": "172.29.86.9"   
 
 Remove the " before {  
 Remove backslash from the string
