@@ -6,7 +6,7 @@ CVIM REST API Steps
 
 Create a GET Request with the following parameters 
 
-URL:  https://10.201.241.229:8445
+URL:  https://10.201.241.229:8445/
 
 Authorization Type: Basic 
 
@@ -17,6 +17,11 @@ Password: 166d4312ec940bf2204d
 
 
 # Exercise 2 
+
+** Fetching the Hardware Information from the Cisco VIM POD **
+
+Append "v1/hwinfo" to the URL in Exercise#1 and send the GET request again. 
+
 
 # Exercise 3 
 
