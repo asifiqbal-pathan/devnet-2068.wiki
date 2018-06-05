@@ -3,6 +3,7 @@ CVIM REST API Steps
 # Exercise 1
 
 **Getting started with the PostMan Client. **
+
 Create a GET Request with the following parameters 
 
 URL:  https://10.201.241.229:8445
