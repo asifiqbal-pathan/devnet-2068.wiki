@@ -67,8 +67,8 @@ Note down the UUID in the response
 
 ### Step4:
 
-To check the status of the offline validation, send a GET request to the following URL
-URL:  https://10.201.241.229:8445/v1/offlinevalidation/{uuid}
+To check the status of the offline validation, send a GET request to the following URL  
+https://10.201.241.229:8445/v1/offlinevalidation/{uuid}
 
 
 
