@@ -38,7 +38,7 @@ Append  "v1/releasemapping/mandatory_features_mapping" to the URL in Exercise#1 
 
 Create a GET Request with the following parameters and send it. 
 
-URL:  https://10.201.241.229:8445/v1/offlinevalidation
+URL:  https://10.201.241.229:8445/v1/setupdata
 
 Authorization Type: Basic 
 
@@ -51,7 +51,33 @@ In the body of the HTTP response you will find the setup_data content.
 
 ### Step2:
 
-Copy the setup data from the HTTP response and edit the json format. 
+Copy the setup data from the HTTP response and edit the json format to look like 
+
+   {      
+          "jsondata": {.. .. ..}
+   } 
+
+
+### Step3:
+
+Create a POST Request and send the jsondata in the body
+
+URL:  https://10.201.241.229:8445/v1/offlinevalidation
+
+Content-Type:   application/json
+
+Authorization Type: Basic 
+
+Username:  admin
+
+Password: 166d4312ec940bf2204d
+
+Body: 
+
+   {      
+          "jsondata": {.. .. ..}
+   } 
+
 
 
 
